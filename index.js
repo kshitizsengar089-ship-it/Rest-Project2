@@ -50,7 +50,8 @@ app.post("/students",(req,res)=>{
 app.get("/students/:id",(req,res)=>{
     let{id}=req.params;
     console.log(id);
-    let student=students.find((s)=>id===s.id);
+    console.log(students);
+    let student=students.find((s)=>id===s.ID);
     console.log(student);
     res.render("show.ejs",{student});
 
