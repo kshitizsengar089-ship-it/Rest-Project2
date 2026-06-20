@@ -13,6 +13,12 @@
         <h2 id="name"><%=student.name%></h2>
         <h3 id="ID">Rollno:<%=student.ID%></h3>
         <h4 id="TotalMarks">TotalMarks:<%=student.TotalMarks%></h4>
+        <a href="http://localhost:8080/students/<%=student.ID%>">See details</a>
+        <a href="http://localhost:8080/students/<%=student.ID%>/edit">    Edit TotalMarks</a>
+         <form method="post" action="/students/<%=student.ID%>?_method=DELETE">
+            <button>delete</button>
+         </form>   
+
         <%}%>
     </div>  
     <a href="http://localhost:8080/students/new">Create NEW Post</a>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Marks</title>
+</head>
+<body>
+    <h2>Edit your Marks</h2>
+    <h3>Name :<%=student.name%></h3>
+    <h3>Rollno :<%=student.ID%></h3>
+    <h3>Student TotalMarks :<%=student.TotalMarks%></h3>
+
+    <form method="post" action="/students/<%=student.ID%>?_method=PATCH">
+        <input placeholder="Enter your marks " name="newMarks" type="text">
+        <br><br>
+        <button>Submit</button>
+    </form>   
+</body>
+</html>
